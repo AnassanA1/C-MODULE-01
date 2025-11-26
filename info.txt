@@ -1,0 +1,6 @@
+exercice 00 :  BraiiiiiiinnnzzzZ
+
+- goal ? -> understand stack vs heap allocation
+
+heap -> dynamique allocation it's when you allocate in the heap which is flexible and use a pointer , more usefule when you dont know the size.
+stack -> 
